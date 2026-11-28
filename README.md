@@ -28,6 +28,7 @@ PowerPoint 外掛新增「我的規則」：老師可以自己加讀音規則，
 1. 先在 game-kit 的 `bank/gt/rules.csv` 改規則，再重新產生遊戲與小工具的讀音資料（做法見 game-kit 的 `bank/README.md`「讀音（台灣讀音）」）。
 2. 要更新 GoodTeacher 字體時，拿 game-kit 的 `bank/gt/rules.csv`（和 readings.txt、classes.txt）當依據，重新做三個字體，再把這三個檔放進 PPT／Word 兩個 zip 的 `GoodTeacher/` 資料夾（PPT zip 的 `st.txt` 不用換）。
 3. 字體做好、Release 換好之後，字體、外掛與 game-kit 的規則檔就又一樣了。
+4. **每次出新版，要挑一個「版本檢查詞」**：選一個「這一版才改對」、舊版一定念錯的常見詞，在發布前跟 Ben 一起決定，再加進 [`docs/版本檢查詞.md`](docs/版本檢查詞.md) 的對照表（每版新增一行，舊的不刪），也要放進安裝說明，讓老師打一個詞就能知道自己是不是最新版。
 - **第 1 步到第 3 步完成之前，兩邊會暫時不同**：遊戲與小工具已經照新規則，字體還是舊的。每次改規則都要記得做第 2、3 步。
 - 最後一次確認兩邊一樣：Release 2026-11-15（2026-11-18 已換成字體 Version 12.004 的檔案，zip 的校驗碼已和本機版逐一核對相同）。PPT、Word zip 裡的 rules.csv、readings.txt、classes.txt 與 game-kit `bank/gt/` 逐檔相同，三個字體也已照同一份 rules.csv 重建。
 - 規則寫法：同一格放多個字＝其中任何一個都可以（例如 `戰战`）；用 `|` 隔開＝連續的字。這在字體、PPT 巨集、遊戲三邊的比對方式一樣。規則是同一組裡第一條符合的就用，「不改」會停在原本讀音。
